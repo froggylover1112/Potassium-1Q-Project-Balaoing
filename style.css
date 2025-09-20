@@ -1,0 +1,102 @@
+html, body {
+  overflow-x: hidden;
+  height: 100%; 
+  margin: 0; 
+}
+
+.header a{
+    text-decoration: none;
+    color: rgb(252, 252, 252);
+}
+
+.header{
+    background: linear-gradient(black 80%,white);
+    color: aliceblue;
+    display: flex;
+
+}
+
+.navbar{
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+    gap: 50px;
+    font-size: 30px;
+    color: rgb(254, 254, 254);
+
+}
+
+.name{
+    font-size: 55px;
+    font-weight: 700;
+    margin-left: 200px;
+    display: flex;
+   
+}
+
+.login{
+    margin-right: 100px;
+    display: flex;
+    align-items: center;
+    font-size: 25px;
+    color: rgb(226, 226, 226);
+}       
+
+.content1{
+    margin-left: 400px;
+    margin-top: 100px;
+  
+}
+.content1 a{
+    color: black;
+    font-size: 40px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.content1 hr{
+    color: black;
+    background-color: black;
+    margin-right: 400px;
+ 
+}
+
+.head{
+    font-size: 40px;
+    font-weight: 700;
+}
+
+
+.footer{
+    display: flex;
+    position: relative;
+    color: aliceblue;
+    font-size: 55px;
+    font-weight: 700;
+    background:linear-gradient( white,black 10%);
+
+}
+
+.footer a{
+    display: flex;
+    align-items: center;
+    margin-left: 300px;
+    gap: 50px;
+    font-size: 30px;
+    color: rgb(254, 254, 254);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.footer img{
+    position: relative;
+    top: 5px;
+}
+.name2 img{
+    position: relative;
+    top:5px;
+}
+.name2{
+    margin-left: 200px;
+}
